@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hossein KarimiNejad
 
-<!--
-**HosseinKariminejad/HosseinKariminejad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Python | DevOps
 
-Here are some ideas to get you started:
+I build practical software, desktop applications,
+and development tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+- Software Developer
+- Interested in Python and Software Engineering
+- Exploring Linux and DevOps
+- Focused on building useful applications
+
+## Technologies
+
+Python · Linux · Docker · Git · GitHub
+
+## Featured Projects
+
+### H-K Studio
+A desktop music application.
+
+### PixelVault
+An image steganography application.
+
+### Kanso
+A code editor and productivity tool.
+
+### GitHub Quick Uploader
+A desktop tool for uploading files to GitHub.
+
+---
+
+## Connect
+
+[GitHub](https://github.com/HosseinKariminejad)
